@@ -94,3 +94,7 @@ node --test        # from the bundle root
 
 - Desktop app only. On `dsh web` the popover explains that the UI cannot restart the process.
 - Running tasks and unsaved sessions are interrupted; the app's own quit confirmation is bypassed.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

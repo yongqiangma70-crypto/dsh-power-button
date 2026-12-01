@@ -1,0 +1,6 @@
+# Source and docs stay LF; Windows scripts keep their native CRLF.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.vbs text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
