@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-power-button
+      name: '@local/dsh-power-button'
+      config: {}

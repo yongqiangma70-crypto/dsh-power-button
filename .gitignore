@@ -1,0 +1,16 @@
+# Install/run artifacts are machine state, never part of the bundle.
+logs/
+node_modules/
+
+# OS noise
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Loose test output
+*.log
+*.tmp

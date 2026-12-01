@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Power button: quit and restart",
+    "description": "Adds a power icon (leftmost) to the phone/monitor pill at the sidebar foot, tooltip \"Restart DeepSeek Harness\". Clicking it opens a confirmation with \"Quit and restart\" or \"Quit only\"; a background Windows helper then shuts the whole app down (tray icon included) and reopens it about two seconds later, which is what plugin updates need for a full reload. Desktop app only; the web build reports that it cannot restart. Running tasks and unsaved sessions are interrupted. The log lands in logs/dsh-power-button.log next to the bundle."
+  }
+}
